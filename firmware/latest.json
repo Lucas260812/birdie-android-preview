@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "deviceNumber": 122,
+      "version": "1.1.11",
+      "url": "https://github.com/Lucas260812/birdie-android-preview/releases/download/firmware-122-1.1.11/BirdieMarkerFirmware-122-1.1.11.bin",
+      "byteCount": 221611,
+      "sha256": "d2c15f6335efe1518a1a3ca49f46dc437b76b3e0542ce9673514befe98bb6ce7",
+      "minimumBatteryPercent": 10
+    }
+  ]
+}
